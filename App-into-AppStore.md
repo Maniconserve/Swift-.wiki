@@ -104,11 +104,3 @@ Signing Identities | https://help.apple.com/developer-account/#/dev0b2a7f6cd
 App Store Review Guidelines | https://developer.apple.com/app-store/review/guidelines/
 Apple Developer | https://developer.apple.com/
 App Store Optimization | https://developer.apple.com/app-store/app-store-optimization/
-
-
-<h2>Conclusion</h2>
-<p>Publishing an iOS app requires preparation and adherence to Apple’s guidelines. Use this guide, test thoroughly, and consider Median’s publishing service to streamline the process. Monitor analytics and update regularly for success.</p>
-<p><em>Disclaimer</em>: Consult Apple’s official documentation for the latest requirements.</p>
-</body></html><!--EndFragment-->
-</body>
-</html>
